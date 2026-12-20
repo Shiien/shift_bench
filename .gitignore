@@ -1,0 +1,35 @@
+# Training checkpoints
+checkpoints/
+*.msgpack.zlib
+*.msgpack.zlib.json
+
+# Experiment outputs, locks, and logs
+runs/
+results/
+locks/
+logs/
+*.log
+job_spec.json
+metrics.npz
+summary.json
+DONE.json
+
+# Generated summaries and figures
+plots/
+summary_table.csv
+rliable_scores.npz
+training_curves.csv
+*_train_curves.png
+*_train_curves.pdf
+
+# Temporary files and caches
+*.tmp
+.jax_cache/
+jax_cache/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Keep the canonical benchmark manifest tracked
+!configs/jobs.jsonl

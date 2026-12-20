@@ -1,0 +1,16 @@
+# Core JAX / RL stack (tested with Python 3.10)
+jax==0.5.3
+# For CUDA 12 GPU execution, install: jax-cuda12-plugin==0.5.3
+flax==0.10.6
+optax==0.2.4
+chex==0.1.90
+numpy==2.2.6
+
+# Environments
+craftax==1.4.5
+gymnax==0.0.6
+
+# Plotting and aggregation
+matplotlib>=3.8
+# Optional: for stratified bootstrap CIs via google-research/rliable
+# rliable
